@@ -54,3 +54,14 @@
 @keyframes qc-digit-in{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
 @media(max-width:850px){.qc{background:linear-gradient(180deg,#ffffff55 0%,#ffffff66 48%,#ffffffdf 65%,#ffffffeb 100%),url('/quick-background.jpg') center/cover}.qc-clock-unit b{font-size:clamp(38px,9vw,76px)}}
 @media(prefers-reduced-motion:reduce){.qc-count::before,.qc-count-kicker i,.qc-clock-colon,.qc-clock-unit b{animation:none}}
+
+/* V13 — equal-height editorial columns, with three evenly stretched photo rows */
+@media (min-width:851px){
+ .qc-inner{grid-template-columns:minmax(0,2fr) minmax(0,1fr);align-items:stretch;}
+ .qc-access{display:flex;flex-direction:column;min-width:0;}
+ .qc-links{flex:1;grid-template-rows:repeat(3,minmax(190px,1fr));align-content:stretch;}
+ .qc-links a{min-height:0;height:100%;}
+ .qc-calendar{display:flex;flex-direction:column;min-width:0;}
+ .qc-count{margin-top:16px;flex:1 0 auto;}
+}
+@media (max-width:850px){.qc-access{min-width:0;}.qc-links a{height:auto;}}

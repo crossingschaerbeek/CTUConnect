@@ -64,3 +64,6 @@ Light neutral photographic background, blue headings, transparent calendar panel
 
 ## V12
 Natural background with a localized white gradient; enlarged animated Strasbourg countdown. Reduced-motion support. Existing calendar and shortcuts unchanged.
+
+## V13 — Balanced Layout
+Desktop columns stretch to the same height; the six shortcuts fill three equal rows, aligned with the bottom of the Strasbourg countdown. Mobile layout remains stacked.
