@@ -55,3 +55,6 @@ Five photo cards across on desktop, responsive layout, date frames, three-line t
 
 ## V9
 Quick access and calendar. Set four NEXT_PUBLIC URLs in Vercel. Calendar uses locally transcribed EP annual calendars 2026–27; not a live feed. OCD dates can be added to public/calendar-extra.json as [{"start":"YYYY-MM-DD","end":"YYYY-MM-DD","type":"OCD"}]. Countdown uses midnight on the opening date, not the sitting time. Replace public/strasbourg.jpg with a verified Strasbourg photo; current placeholder is the supplied background. Sources: https://www.europarl.europa.eu/cmsdata/298340/EP%20Calendar%202026_EN.pdf and https://vienna.europarl.europa.eu/files/live/sites/eplo-vienna/files/dossiers/publications/Calendar%202027_EN.pdf.
+
+## V10 — Quick Access expanded
+Six shortcuts, including EP Transfer and My PMO. Configure NEXT_PUBLIC_EP_TRANSFER_URL and NEXT_PUBLIC_MY_PMO_URL with approved internal URLs. Original-colour section background and supplied Strasbourg photograph; neutral dark overlays for legibility.
