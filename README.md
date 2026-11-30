@@ -70,3 +70,6 @@ Desktop columns stretch to the same height; the six shortcuts fill three equal r
 
 ## V14
 Current Brussels date outlined in parliamentary calendar. Home training section with three filtered catalogue links and four fictional December 2026 sessions. Registration toggles existing local demo enrolment state; no actual registration.
+
+## V15 — Training visuals
+Three photographic training links with rightward transparent fades. Parliament photo is local; two illustrative photos use Unsplash URLs.
