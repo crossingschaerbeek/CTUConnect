@@ -61,3 +61,6 @@ Six shortcuts, including EP Transfer and My PMO. Configure NEXT_PUBLIC_EP_TRANSF
 
 ## V11 — Clean Editorial
 Light neutral photographic background, blue headings, transparent calendar panel and uncolored days, accessible blue navigation and focus indicators. Dark photographic shortcuts and Strasbourg countdown retained.
+
+## V12
+Natural background with a localized white gradient; enlarged animated Strasbourg countdown. Reduced-motion support. Existing calendar and shortcuts unchanged.

@@ -32,3 +32,25 @@
 .qc-nav{color:#074992;}.qc-nav button{background:transparent;color:#074992;border:0;border-radius:50%;}.qc-nav button:hover{background:#07499212;}
 .qc-days{gap:4px;}.qc-days>b{color:#52657a;font-size:12px;padding:8px 0;}.qc-days button{color:#14263b;border-radius:3px;}.qc-days button:hover{box-shadow:inset 0 0 0 1px #074992;}.qc-days button.chosen{outline:2px solid #074992;outline-offset:1px;}.qc-days button:focus-visible,.qc-nav button:focus-visible{outline:2px solid #074992;outline-offset:2px;}
 .qc-legend{color:#14263b;}.qc-calendar>small{color:#52657a;}.qc-source{color:#074992;font-weight:700;}.qc-calendar>p{color:#14263b;}.qc-count{color:#fff;}.qc-links a{color:white;}.qc-links a:focus-visible{outline-color:#074992;}
+
+/* V12 — natural photography and animated Strasbourg clock */
+.qc{background:linear-gradient(90deg,rgba(255,255,255,.32) 0%,rgba(255,255,255,.38) 48%,rgba(255,255,255,.84) 69%,rgba(255,255,255,.89) 100%),url('/quick-background.jpg') center/cover;}
+.qc h2{color:#074992;text-shadow:0 1px 12px #fff9;}
+.qc-count{position:relative;isolation:isolate;overflow:hidden;background:#10243b;min-height:clamp(240px,23vw,350px);padding:0;display:flex;justify-content:flex-end;}
+.qc-count::before{content:'';position:absolute;inset:0;z-index:-2;background:url('/strasbourg.jpg') center 43%/cover;animation:qc-photo-drift 20s ease-in-out infinite alternate;}
+.qc-count::after{content:'';position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,#07142108 0%,#07142144 28%,#071421d9 68%,#071421f5 100%);}
+.qc-count>.qc-count-content{display:flex;flex-direction:column;gap:8px;margin:0;padding:clamp(14px,1.7vw,25px);width:100%;}
+.qc-count-kicker{display:flex;align-items:center;gap:7px;letter-spacing:.13em;font-weight:800;}
+.qc-count-kicker i{width:7px;height:7px;background:#a9d8ff;border-radius:50%;box-shadow:0 0 10px #a9d8ff;animation:qc-pulse 2s ease-in-out infinite;}
+.qc-count strong{font-size:clamp(15px,1.4vw,22px);font-weight:700;}
+.qc-clock{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;width:100%;margin:8px 0 3px;}
+.qc-clock-unit{position:relative;min-width:0;text-align:center;display:flex;flex-direction:column;gap:8px;}
+.qc-clock-unit b{font-family:Manrope,Arial,sans-serif;font-size:clamp(30px,4.4vw,76px);font-weight:800;line-height:1;letter-spacing:-.07em;font-variant-numeric:tabular-nums;animation:qc-digit-in .45s cubic-bezier(.2,.8,.2,1) both;text-shadow:0 3px 20px #0006;}
+.qc-clock-unit small{font-size:10px;letter-spacing:.13em;font-weight:700;color:#e3edf9;}
+.qc-clock-colon{position:absolute;left:-10px;top:0;font-size:clamp(24px,3vw,48px);font-style:normal;line-height:1;color:#a9d8ff;animation:qc-pulse 2s ease-in-out infinite;}
+.qc-count-foot{border-top:1px solid #ffffff40;padding-top:10px;color:#d7e4f2;}
+@keyframes qc-photo-drift{from{transform:scale(1)}to{transform:scale(1.09) translateY(-1%)}}
+@keyframes qc-pulse{0%,100%{opacity:1}50%{opacity:.45}}
+@keyframes qc-digit-in{from{opacity:.35;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:850px){.qc{background:linear-gradient(180deg,#ffffff55 0%,#ffffff66 48%,#ffffffdf 65%,#ffffffeb 100%),url('/quick-background.jpg') center/cover}.qc-clock-unit b{font-size:clamp(38px,9vw,76px)}}
+@media(prefers-reduced-motion:reduce){.qc-count::before,.qc-count-kicker i,.qc-clock-colon,.qc-clock-unit b{animation:none}}
