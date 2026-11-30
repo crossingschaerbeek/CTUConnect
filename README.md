@@ -52,3 +52,6 @@ Replaces the hero Explore button with two mailto links for Planning and Administ
 
 ## V8 — Latest News
 Five photo cards across on desktop, responsive layout, date frames, three-line titles, article preview and local publishing with cover URL. Demo articles only.
+
+## V9
+Quick access and calendar. Set four NEXT_PUBLIC URLs in Vercel. Calendar uses locally transcribed EP annual calendars 2026–27; not a live feed. OCD dates can be added to public/calendar-extra.json as [{"start":"YYYY-MM-DD","end":"YYYY-MM-DD","type":"OCD"}]. Countdown uses midnight on the opening date, not the sitting time. Replace public/strasbourg.jpg with a verified Strasbourg photo; current placeholder is the supplied background. Sources: https://www.europarl.europa.eu/cmsdata/298340/EP%20Calendar%202026_EN.pdf and https://vienna.europarl.europa.eu/files/live/sites/eplo-vienna/files/dossiers/publications/Calendar%202027_EN.pdf.
