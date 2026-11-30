@@ -40,3 +40,6 @@ Import the repository into Vercel as a Next.js project to run a **public demonst
 - Validated mission / technical data and real scheduling rules
 - Approved Microsoft Graph / SharePoint integration
 - Notification and assignment workflows
+
+## V4 — Behind Democracy
+Conference-oriented homepage, animated microphone, interpretation signal flow and interactive visual faders. External illustrative conference photographs are not verified European Parliament photographs; replace with approved institutional photography before release. No live equipment connection.
