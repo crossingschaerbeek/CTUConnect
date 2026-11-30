@@ -58,3 +58,6 @@ Quick access and calendar. Set four NEXT_PUBLIC URLs in Vercel. Calendar uses lo
 
 ## V10 — Quick Access expanded
 Six shortcuts, including EP Transfer and My PMO. Configure NEXT_PUBLIC_EP_TRANSFER_URL and NEXT_PUBLIC_MY_PMO_URL with approved internal URLs. Original-colour section background and supplied Strasbourg photograph; neutral dark overlays for legibility.
+
+## V11 — Clean Editorial
+Light neutral photographic background, blue headings, transparent calendar panel and uncolored days, accessible blue navigation and focus indicators. Dark photographic shortcuts and Strasbourg countdown retained.

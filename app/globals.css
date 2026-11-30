@@ -24,3 +24,11 @@
 
 /* V10: original photograph colours, neutral contrast for readability */
 .qc h2{text-shadow:0 2px 8px #000;background:#0009;width:fit-content;padding:5px 12px}.qc-calendar{background:#101010bd;padding:18px}.qc-links a{min-height:190px;padding-right:48px}.qc-count{background-position:center 45%;min-height:220px;display:flex;flex-direction:column;justify-content:end}.qc-links a:focus-visible{outline:3px solid white;outline-offset:2px}
+
+/* V11 — clean editorial, light calendar independent of global theme */
+.qc{background:linear-gradient(180deg,rgba(255,255,255,.91),rgba(255,255,255,.88)),url('/quick-background.jpg') center/cover;color:#14263b;}
+.qc h2{color:#074992;background:none;text-shadow:none;padding:0;width:auto;margin:0 0 20px;}
+.qc-calendar{background:transparent;padding:0;box-shadow:none;color:#14263b;}
+.qc-nav{color:#074992;}.qc-nav button{background:transparent;color:#074992;border:0;border-radius:50%;}.qc-nav button:hover{background:#07499212;}
+.qc-days{gap:4px;}.qc-days>b{color:#52657a;font-size:12px;padding:8px 0;}.qc-days button{color:#14263b;border-radius:3px;}.qc-days button:hover{box-shadow:inset 0 0 0 1px #074992;}.qc-days button.chosen{outline:2px solid #074992;outline-offset:1px;}.qc-days button:focus-visible,.qc-nav button:focus-visible{outline:2px solid #074992;outline-offset:2px;}
+.qc-legend{color:#14263b;}.qc-calendar>small{color:#52657a;}.qc-source{color:#074992;font-weight:700;}.qc-calendar>p{color:#14263b;}.qc-count{color:#fff;}.qc-links a{color:white;}.qc-links a:focus-visible{outline-color:#074992;}
