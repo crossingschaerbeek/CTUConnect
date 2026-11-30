@@ -49,3 +49,6 @@ European Parliament blue (#074992) and Welcome to the CTU World editorial introd
 
 ## V7 — Contact actions
 Replaces the hero Explore button with two mailto links for Planning and Administrator. No automatic email sending.
+
+## V8 — Latest News
+Five photo cards across on desktop, responsive layout, date frames, three-line titles, article preview and local publishing with cover URL. Demo articles only.
