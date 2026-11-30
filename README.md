@@ -67,3 +67,6 @@ Natural background with a localized white gradient; enlarged animated Strasbourg
 
 ## V13 — Balanced Layout
 Desktop columns stretch to the same height; the six shortcuts fill three equal rows, aligned with the bottom of the Strasbourg countdown. Mobile layout remains stacked.
+
+## V14
+Current Brussels date outlined in parliamentary calendar. Home training section with three filtered catalogue links and four fictional December 2026 sessions. Registration toggles existing local demo enrolment state; no actual registration.
