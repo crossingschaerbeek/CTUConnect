@@ -1,0 +1,42 @@
+# CTU Connect — V1 demonstration
+
+A modern, responsive digital workplace prototype for a Conference Technicians Unit.
+
+## Run locally
+
+```bash
+npm install
+npm run dev
+```
+
+Open http://localhost:3000.
+
+## Features
+
+- News-focused home and configurable quick links
+- Operations overview and missions catalogue
+- Training catalogue with demo enrolment
+- Overtime availability (AM / PM, all seven days) and Planning Office weekly matrix
+- **Actual PDF generation** (using jsPDF) for planning availability and technical reports
+- Technical reporting editor with locally saved drafts
+- Conference rooms and exhibition spaces directory
+- Procedures, documentation, troubleshooting and digital toolbox
+- People, CTU Life, Welcome Pack and onboarding checklists
+- Demo administration for publishing news
+- Mobile layout, dark mode, and local demo persistence
+
+## Important limitations
+
+This is an **independent demonstration**, not an official European Parliament service. All seeded content is fictitious and is clearly labelled as sample content. Personal changes are saved to **this browser only** (`localStorage`), not to a shared database. There is no SSO, access control, confidential documentation, shared submissions, mail service, or integration with Parliament systems. Do not enter personal, restricted or operationally sensitive data. Before real deployment, confirm institutional authorization, approved hosting, data classification and access controls. Publishing code to a public repository does not make this suitable for handling protected information.
+
+## Deployment
+
+Import the repository into Vercel as a Next.js project to run a **public demonstration using fictional data only**. The V1 prototype is intentionally independent of SharePoint / Teams / Outlook. No environment variables are needed for the demo.
+
+## Next steps
+
+- Institutional identity / SSO and user roles
+- Approved persistence backend, audit trail, retention and privacy
+- Validated mission / technical data and real scheduling rules
+- Approved Microsoft Graph / SharePoint integration
+- Notification and assignment workflows
