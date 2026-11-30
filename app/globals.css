@@ -78,3 +78,10 @@
 .training-tracks button>small,.training-tracks button>span:not(.training-track-photo),.training-tracks button>b{position:relative;text-shadow:0 2px 6px #000;}
 @media(max-width:480px){.training-tracks button{padding-left:28%;gap:8px;min-height:105px}.training-tracks button:hover{padding-left:28%}.training-tracks button .training-track-photo{width:40%}}
 @media(prefers-reduced-motion:reduce){.training-tracks button .training-track-photo{transition:none;transform:none!important}}
+
+/* V17 — synchronized training agenda hover */
+.training-agenda .training-date,.training-agenda .training-register{transition:background-color .25s ease,color .25s ease,border-color .25s ease;}
+.training-agenda .training-register{border:1px solid #fff;}
+.training-agenda article:hover .training-date,.training-agenda article:focus-within .training-date,.training-agenda article:hover .training-register,.training-agenda article:focus-within .training-register{background-color:#074992;color:#fff;border-color:#fff;}
+.training-agenda article:hover .training-date strong,.training-agenda article:hover .training-date span,.training-agenda article:focus-within .training-date strong,.training-agenda article:focus-within .training-date span{color:#fff;}
+@media(prefers-reduced-motion:reduce){.training-agenda .training-date,.training-agenda .training-register{transition:none;}}

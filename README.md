@@ -73,3 +73,6 @@ Current Brussels date outlined in parliamentary calendar. Home training section 
 
 ## V15 — Training visuals
 Three photographic training links with rightward transparent fades. Parliament photo is local; two illustrative photos use Unsplash URLs.
+
+## V17 Training Hover
+Based on V15; synchronized blue date and registration button on row hover or keyboard focus.
