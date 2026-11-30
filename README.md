@@ -43,3 +43,6 @@ Import the repository into Vercel as a Next.js project to run a **public demonst
 
 ## V4 — Behind Democracy
 Conference-oriented homepage, animated microphone, interpretation signal flow and interactive visual faders. External illustrative conference photographs are not verified European Parliament photographs; replace with approved institutional photography before release. No live equipment connection.
+
+## V5
+European Parliament blue (#074992) and Welcome to the CTU World editorial introduction. Existing conference animations and modules retained.
