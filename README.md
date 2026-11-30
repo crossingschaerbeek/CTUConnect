@@ -46,3 +46,6 @@ Conference-oriented homepage, animated microphone, interpretation signal flow an
 
 ## V5
 European Parliament blue (#074992) and Welcome to the CTU World editorial introduction. Existing conference animations and modules retained.
+
+## V7 — Contact actions
+Replaces the hero Explore button with two mailto links for Planning and Administrator. No automatic email sending.
